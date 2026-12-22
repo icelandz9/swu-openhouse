@@ -33,6 +33,9 @@ fivepalm_capture_*.jpg
 !web/public/logo/*.png
 !web/public/cpe-ig-qr.png
 !web/app/icon.png
+# Source design assets (frames, stickers, logo kit). Only PNGs: JPGs here may be sample shots of people
+!template/**/*.png
+!mascot-stickers/**/*.png
 
 # misc
 .DS_Store
