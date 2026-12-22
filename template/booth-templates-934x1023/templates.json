@@ -1,0 +1,282 @@
+[
+ {
+  "file": "A-maroon.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 60,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 14
+ },
+ {
+  "file": "B-film.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 80,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 0
+ },
+ {
+  "file": "C-white-red.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 60,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 18
+ },
+ {
+  "file": "D-pixel.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 190,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 0
+ },
+ {
+  "file": "E-magazine.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 250,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 0
+ },
+ {
+  "file": "F-digicam.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 110,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 0
+ },
+ {
+  "file": "G-polaroid.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 100,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 4
+ },
+ {
+  "file": "H-ticket.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 70,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 20
+ },
+ {
+  "file": "I-world.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 170,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 0
+ },
+ {
+  "file": "J-handheld.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 70,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 6
+ },
+ {
+  "file": "K-stage-clear.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 225,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 0
+ },
+ {
+  "file": "L-arcade.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 210,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 0
+ },
+ {
+  "file": "M-character-select.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 120,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 0
+ },
+ {
+  "file": "N-new-challenger.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 200,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 0
+ },
+ {
+  "file": "O-openhouse-exe.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 130,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 0
+ },
+ {
+  "file": "P-space.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 150,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 0
+ },
+ {
+  "file": "Q-dungeon.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 170,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 0
+ },
+ {
+  "file": "R-blocks.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 150,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 0
+ },
+ {
+  "file": "S-snake.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 130,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 0
+ },
+ {
+  "file": "T-kawaii.png",
+  "width": 1080,
+  "height": 1440,
+  "slots": [
+   {
+    "x": 73,
+    "y": 150,
+    "w": 934,
+    "h": 1023
+   }
+  ],
+  "corner_radius": 0
+ }
+]
